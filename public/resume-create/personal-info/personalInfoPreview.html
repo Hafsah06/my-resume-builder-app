@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Information Preview</title>
+    <link rel="stylesheet" href="/resume-create/personal-info/personalInfoPreview.css">
+</head>
+
+<body>
+    <main class="preview-wrapper">
+        <section class="preview-header">
+            <span class="preview-badge">Preview</span>
+            <h1>Personal Information Preview</h1>
+            <p>Review your entered details before moving to the next section.</p>
+        </section>
+
+        <section class="preview-card">
+            <div class="preview-row">
+                <span class="label">Full Name</span>
+                <span id="previewFullName" class="value"></span>
+            </div>
+
+            <div class="preview-row">
+                <span class="label">Phone</span>
+                <span id="previewPhone" class="value"></span>
+            </div>
+
+            <div class="preview-row">
+                <span class="label">Email</span>
+                <span id="previewEmail" class="value"></span>
+            </div>
+
+            <div class="preview-row">
+                <span class="label">Address</span>
+                <span id="previewAddress" class="value"></span>
+            </div>
+
+            <div class="preview-row">
+                <span class="label">LinkedIn</span>
+                <span id="previewLinkedin" class="value"></span>
+            </div>
+
+            <div class="preview-row">
+                <span class="label">GitHub</span>
+                <span id="previewGithub" class="value"></span>
+            </div>
+
+            <div class="preview-row">
+                <span class="label">Profile Picture</span>
+                <span id="previewProfileImage" class="value"></span>
+            </div>
+
+            <div class="preview-buttons">
+                <button onclick="goBackToForm()" class="back-btn">← Back</button>
+                <button onclick="goNext()" class="next-btn">Next →</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="/auth/auth.js"></script>
+    <script src="/resume-create/personal-info/personalInfoPreview.js"></script>
+</body>
+
+</html>

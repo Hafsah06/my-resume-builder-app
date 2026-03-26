@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certifications | Resume Builder</title>
+    <link rel="stylesheet" href="/resume-create/certifications/certifications.css">
+</head>
+
+<body>
+    <main class="page-wrapper">
+        <section class="certifications-page">
+            <div class="page-header">
+                <div>
+                    <span class="page-badge">Resume Builder</span>
+                    <h1>Professional Certifications</h1>
+                    <p>
+                        Add your professional certifications and credentials earned from recognized organizations.
+                    </p>
+                </div>
+            </div>
+
+            <div class="form-card">
+                <div id="certificationsEntries">
+                </div>
+
+                <button type="button" onclick="addCertificationEntry()" class="add-more-btn">
+                    + Add More Certification
+                </button>
+
+                <form id="certificationsForm" style="display: none;">
+                </form>
+
+                <div class="buttons">
+                    <button type="button" onclick="goBack()" class="back-btn">
+                        ← Back
+                    </button>
+
+                    <div class="right-buttons">
+                        <button type="button" onclick="previewCertifications()" class="preview-btn">
+                            Preview
+                        </button>
+
+                        <button type="button" onclick="saveCertifications()" class="save-btn">
+                            Save
+                        </button>
+
+                        <button type="button" onclick="nextPage()" class="next-btn">
+                            Next →
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="/auth/auth.js"></script>
+    <script src="/resume-create/certifications/certifications.js"></script>
+</body>
+
+</html>

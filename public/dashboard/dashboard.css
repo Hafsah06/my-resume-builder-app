@@ -1,0 +1,255 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f8ff;
+    color: #183153;
+    min-height: 100vh;
+}
+
+.navbar {
+    width: 100%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #dbe7f7;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 32px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.brand-area h2 {
+    color: #0a58ca;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.dashboard-container {
+    width: 100%;
+    margin: 0;
+    padding: 32px;
+    padding-bottom: 60px;
+    min-height: calc(100vh - 80px);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.hero-section {
+    width: 100%;
+    background: linear-gradient(135deg, #0d6efd 0%, #5fa8ff 100%);
+    color: #ffffff;
+    border-radius: 20px;
+    padding: 44px 40px;
+    box-shadow: 0 16px 40px rgba(13, 110, 253, 0.16);
+    margin-bottom: 32px;
+}
+
+.hero-badge {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    margin-bottom: 18px;
+}
+
+.hero-text h1 {
+    font-size: 2.4rem;
+    margin-bottom: 14px;
+    font-weight: 700;
+}
+
+.hero-text p {
+    max-width: 800px;
+    line-height: 1.7;
+    font-size: 1.05rem;
+}
+
+.action-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 24px;
+    width: 100%;
+    margin-top: 8px;
+}
+
+.action-card {
+    background-color: #ffffff;
+    border-radius: 18px;
+    padding: 30px 24px;
+    box-shadow: 0 12px 28px rgba(20, 80, 150, 0.08);
+    border: 1px solid #e4eefb;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    min-height: 380px;
+}
+
+.action-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(13, 110, 253, 0.15);
+}
+
+.card-content {
+    flex-grow: 1;
+}
+
+.card-footer {
+    margin-top: auto;
+    padding-top: 18px;
+    border-top: 1px solid #eef3fb;
+}
+
+.icon-circle {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background-color: #eaf3ff;
+    color: #0d6efd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    margin-bottom: 16px;
+}
+
+.action-card h3 {
+    color: #0a58ca;
+    margin-bottom: 12px;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.action-card p {
+    color: #5e6d7d;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    font-size: 1rem;
+}
+
+.feature-list {
+    list-style: none;
+    margin-top: 10px;
+    padding-left: 0;
+}
+
+.feature-list li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 12px;
+    color: #4f6277;
+    font-size: 0.98rem;
+    line-height: 1.6;
+}
+
+.feature-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #0d6efd;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.primary-btn,
+.outline-btn {
+    border: none;
+    border-radius: 10px;
+    padding: 13px 18px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.primary-btn {
+    background-color: #0d6efd;
+    color: #ffffff;
+    width: 100%;
+}
+
+.primary-btn:hover {
+    background-color: #0b5ed7;
+}
+
+.outline-btn {
+    background-color: transparent;
+    color: #0d6efd;
+    border: 1px solid #0d6efd;
+}
+
+.outline-btn:hover {
+    background-color: #0d6efd;
+    color: #ffffff;
+}
+
+@media (max-width: 992px) {
+    .dashboard-container {
+        padding: 24px;
+        padding-bottom: 50px;
+    }
+
+    .hero-section {
+        padding: 34px 28px;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 16px 18px;
+    }
+
+    .brand-area h2 {
+        font-size: 1.3rem;
+    }
+
+    .dashboard-container {
+        padding: 18px;
+        padding-bottom: 40px;
+    }
+
+    .hero-section {
+        padding: 28px 20px;
+        border-radius: 16px;
+    }
+
+    .hero-text h1 {
+        font-size: 1.7rem;
+    }
+
+    .hero-text p {
+        font-size: 0.95rem;
+    }
+
+    .action-section {
+        grid-template-columns: 1fr;
+    }
+
+    .outline-btn {
+        padding: 10px 14px;
+    }
+}

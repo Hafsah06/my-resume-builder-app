@@ -1,0 +1,159 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #eaf3ff 0%, #ffffff 100%);
+    color: #123;
+    min-height: 100vh;
+}
+
+.page-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 1000px;
+    background-color: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 18px 45px rgba(0, 84, 180, 0.12);
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.brand-block {
+    background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+    color: #ffffff;
+    padding: 48px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.brand-block h1 {
+    font-size: 2.2rem;
+    margin-bottom: 16px;
+}
+
+.brand-block p {
+    font-size: 1rem;
+    line-height: 1.7;
+    opacity: 0.95;
+}
+
+.form-block {
+    padding: 48px 40px;
+}
+
+.form-block h2 {
+    color: #0a58ca;
+    margin-bottom: 8px;
+    font-size: 2rem;
+}
+
+.sub-text {
+    color: #5f6b7a;
+    margin-bottom: 28px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #174ea6;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px 14px;
+    border: 1px solid #cfdcf3;
+    border-radius: 10px;
+    outline: none;
+    font-size: 1rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-group input:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.15);
+}
+
+.primary-btn {
+    width: 100%;
+    border: none;
+    background-color: #0d6efd;
+    color: #ffffff;
+    padding: 14px 18px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.primary-btn:hover {
+    background-color: #0b5ed7;
+    transform: translateY(-1px);
+}
+
+.message-text {
+    margin-top: 16px;
+    min-height: 22px;
+    font-size: 0.95rem;
+}
+
+.switch-link {
+    margin-top: 24px;
+    text-align: center;
+    color: #4c5b6b;
+}
+
+.switch-link a {
+    color: #0d6efd;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.switch-link a:hover {
+    text-decoration: underline;
+}
+
+.success-text {
+    color: #0f9d58;
+}
+
+.error-text {
+    color: #d93025;
+}
+
+@media (max-width: 768px) {
+    .auth-card {
+        grid-template-columns: 1fr;
+    }
+
+    .brand-block,
+    .form-block {
+        padding: 32px 24px;
+    }
+
+    .brand-block h1 {
+        font-size: 1.8rem;
+    }
+
+    .form-block h2 {
+        font-size: 1.6rem;
+    }
+}

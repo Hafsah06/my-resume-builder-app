@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Languages | Resume Builder</title>
+    <link rel="stylesheet" href="/resume-create/languages/languages.css">
+</head>
+
+<body>
+    <main class="page-wrapper">
+        <section class="languages-page">
+            <div class="page-header">
+                <div>
+                    <span class="page-badge">Resume Builder</span>
+                    <h1>Languages</h1>
+                    <p>
+                        Add languages you speak. Include your proficiency level for each language.
+                    </p>
+                </div>
+            </div>
+
+            <div class="form-card">
+                <div id="languagesEntries">
+                </div>
+
+                <button type="button" onclick="addLanguageEntry()" class="add-more-btn">
+                    + Add More Language
+                </button>
+
+                <form id="languagesForm" style="display: none;">
+                </form>
+
+                <div class="buttons">
+                    <button type="button" onclick="goBack()" class="back-btn">
+                        ← Back
+                    </button>
+
+                    <div class="right-buttons">
+                        <button type="button" onclick="previewLanguages()" class="preview-btn">
+                            Preview
+                        </button>
+
+                        <button type="button" onclick="saveLanguages()" class="save-btn">
+                            Save
+                        </button>
+
+                        <button type="button" onclick="nextPage()" class="next-btn">
+                            Finish →
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="/auth/auth.js"></script>
+    <script src="/resume-create/languages/languages.js"></script>
+</body>
+
+</html>

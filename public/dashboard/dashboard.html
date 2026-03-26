@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Resume Builder</title>
+    <link rel="stylesheet" href="/dashboard/dashboard.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="brand-area">
+            <h2>Resume Builder</h2>
+        </div>
+
+        <div class="nav-actions">
+            <button id="logoutBtn" class="outline-btn">
+                Logout
+            </button>
+        </div>
+    </header>
+
+    <main class="dashboard-container">
+        <section class="hero-section">
+            <div class="hero-text">
+                <span class="hero-badge">Professional Resume App</span>
+                <h1>
+                    Welcome, <span id="displayUsername">User</span>
+                </h1>
+                <p>
+                    Create, preview, and edit your resume in a clean and professional workspace.
+                </p>
+            </div>
+        </section>
+
+        <section class="action-section">
+            <div class="action-card">
+                <div class="card-content">
+                    <div class="icon-circle">+</div>
+                    <h3>Create Your Resume</h3>
+                    <p>
+                        Start building a new professional resume from scratch and organize your details step by step.
+                    </p>
+
+                    <ul class="feature-list">
+                        <li>Personal information</li>
+                        <li>Education details</li>
+                        <li>Experience and skills</li>
+                    </ul>
+                </div>
+
+                <div class="card-footer">
+                    <button id="createResumeBtn" class="primary-btn">
+                        Create Resume
+                    </button>
+                </div>
+            </div>
+
+            <div class="action-card">
+                <div class="card-content">
+                    <div class="icon-circle">👁</div>
+                    <h3>Preview Your Resume</h3>
+                    <p>
+                        Review your resume layout, check your information, and see how your final document will appear.
+                    </p>
+
+                    <ul class="feature-list">
+                        <li>Live resume view</li>
+                        <li>Layout checking</li>
+                        <li>Final review before download</li>
+                    </ul>
+                </div>
+
+                <div class="card-footer">
+                    <button id="previewResumeBtn" class="primary-btn">
+                        Preview Resume
+                    </button>
+                </div>
+            </div>
+
+            <div class="action-card">
+                <div class="card-content">
+                    <div class="icon-circle">✎</div>
+                    <h3>Edit Your Resume</h3>
+                    <p>
+                        Update personal details, improve sections, and make your resume stronger anytime you want.
+                    </p>
+
+                    <ul class="feature-list">
+                        <li>Update saved information</li>
+                        <li>Edit sections anytime</li>
+                        <li>Improve resume quality</li>
+                    </ul>
+                </div>
+
+                <div class="card-footer">
+                    <button id="editResumeBtn" class="primary-btn">
+                        Edit Resume
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="/auth/auth.js"></script>
+    <script src="/dashboard/dashboard.js"></script>
+</body>
+
+</html>

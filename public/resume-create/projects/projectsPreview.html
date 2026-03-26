@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects Preview</title>
+    <link rel="stylesheet" href="/resume-create/projects/projectsPreview.css">
+</head>
+
+<body>
+    <main class="page-wrapper">
+        <section class="preview-page">
+            <div class="page-header">
+                <div>
+                    <span class="page-badge">Preview</span>
+                    <h1>Projects Preview</h1>
+                    <p>Review your entered projects before moving forward.</p>
+                </div>
+            </div>
+
+            <div class="preview-card">
+                <div id="projectsPreviewList">
+                </div>
+
+                <div class="preview-buttons">
+                    <button onclick="goBackToForm()" class="back-btn">← Back</button>
+                    <button onclick="goNext()" class="next-btn">Next →</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="/auth/auth.js"></script>
+    <script src="/resume-create/projects/projectsPreview.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience Preview</title>
+    <link rel="stylesheet" href="/resume-create/experience/experiencePreview.css">
+</head>
+
+<body>
+    <main class="page-wrapper">
+        <section class="preview-page">
+            <div class="page-header">
+                <div>
+                    <span class="page-badge">Preview</span>
+                    <h1>Experience Preview</h1>
+                    <p>Review your entered work experience details before moving forward.</p>
+                </div>
+            </div>
+
+            <div class="preview-card">
+                <div id="experiencePreviewList">
+                </div>
+
+                <div class="preview-buttons">
+                    <button onclick="goBackToForm()" class="back-btn">← Back</button>
+                    <button onclick="goNext()" class="next-btn">Next →</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="/auth/auth.js"></script>
+    <script src="/resume-create/experience/experiencePreview.js"></script>
+</body>
+
+</html>

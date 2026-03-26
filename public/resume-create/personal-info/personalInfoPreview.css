@@ -1,0 +1,127 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f8ff;
+    color: #183153;
+    min-height: 100vh;
+}
+
+.preview-wrapper {
+    width: 100%;
+    padding: 32px;
+}
+
+.preview-header {
+    background: linear-gradient(135deg, #0d6efd 0%, #5fa8ff 100%);
+    color: #ffffff;
+    border-radius: 20px;
+    padding: 38px 32px;
+    margin-bottom: 28px;
+}
+
+.preview-badge {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    margin-bottom: 16px;
+}
+
+.preview-header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.preview-header p {
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.preview-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: 0 12px 28px rgba(20, 80, 150, 0.08);
+    border: 1px solid #e4eefb;
+}
+
+.preview-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 18px 0;
+    border-bottom: 1px solid #eef3fb;
+}
+
+.label {
+    font-weight: 700;
+    color: #0a58ca;
+    min-width: 180px;
+}
+
+.value {
+    flex: 1;
+    color: #4f6277;
+    text-align: left;
+}
+
+.preview-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 28px;
+}
+
+.back-btn,
+.next-btn {
+    border: none;
+    border-radius: 10px;
+    padding: 12px 22px;
+    font-size: 0.96rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.back-btn {
+    background: #6b7280;
+    color: #ffffff;
+}
+
+.next-btn {
+    background: #1e40af;
+    color: #ffffff;
+}
+
+@media (max-width: 768px) {
+    .preview-wrapper {
+        padding: 18px;
+    }
+
+    .preview-header {
+        padding: 28px 20px;
+    }
+
+    .preview-header h1 {
+        font-size: 1.7rem;
+    }
+
+    .preview-card {
+        padding: 20px 16px;
+    }
+
+    .preview-row {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .preview-buttons {
+        flex-direction: column;
+        gap: 12px;
+    }
+}

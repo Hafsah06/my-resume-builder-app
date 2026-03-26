@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Resume Builder</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <div class="auth-card">
+            <div class="brand-block">
+                <h1>Resume Builder</h1>
+                <p>
+                    Login to continue building and managing your resumes.
+                </p>
+            </div>
+
+            <div class="form-block">
+                <h2>Welcome Back</h2>
+                <p class="sub-text">Login with your username or email.</p>
+
+                <form id="loginForm" novalidate>
+                    <div class="input-group">
+                        <label for="login">Username or Email</label>
+                        <input
+                            type="text"
+                            id="login"
+                            name="login"
+                            placeholder="Enter username or email"
+                            required
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Enter your password"
+                            required
+                        >
+                    </div>
+
+                    <button type="submit" class="primary-btn">
+                        Login
+                    </button>
+
+                    <p id="message" class="message-text"></p>
+                </form>
+
+                <p class="switch-link">
+                    Don’t have an account?
+                    <a href="/signup/signup.html">Sign Up</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+
+</html>

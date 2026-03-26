@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills | Resume Builder</title>
+    <link rel="stylesheet" href="/resume-create/skills/skills.css">
+</head>
+
+<body>
+    <main class="page-wrapper">
+        <section class="skills-page">
+            <div class="page-header">
+                <div>
+                    <span class="page-badge">Resume Builder</span>
+                    <h1>Professional Skills</h1>
+                    <p>
+                        Add your skills organized by type: Technical, Soft Skills, Management, Languages, Tools, and more.
+                    </p>
+                </div>
+            </div>
+
+            <div class="form-card">
+                <div class="skill-tabs">
+                    <button class="tab-btn active" onclick="switchTab('technical')">
+                        Technical
+                    </button>
+                    <button class="tab-btn" onclick="switchTab('soft')">
+                        Soft Skills
+                    </button>
+                    <button class="tab-btn" onclick="switchTab('management')">
+                        Management
+                    </button>
+                    <button class="tab-btn" onclick="switchTab('languages')">
+                        Languages
+                    </button>
+                    <button class="tab-btn" onclick="switchTab('tools')">
+                        Tools
+                    </button>
+                    <button class="tab-btn" onclick="switchTab('other')">
+                        Other
+                    </button>
+                </div>
+
+                <div id="technical" class="skill-section active">
+                    <h3>Technical Skills</h3>
+                    <p class="section-desc">Programming languages, frameworks, databases, etc.</p>
+                    <div class="skillsEntries-technical">
+                        <!-- Skills entries will be added here dynamically -->
+                    </div>
+                    <button type="button" onclick="addSkillEntry('technical')" class="add-more-btn">
+                        + Add Technical Skill
+                    </button>
+                </div>
+
+                <div id="soft" class="skill-section">
+                    <h3>Soft Skills</h3>
+                    <p class="section-desc">Communication, leadership, problem-solving, etc.</p>
+                    <div class="skillsEntries-soft">
+                    </div>
+                    <button type="button" onclick="addSkillEntry('soft')" class="add-more-btn">
+                        + Add Soft Skill
+                    </button>
+                </div>
+
+                <div id="management" class="skill-section">
+                    <h3>Management Skills</h3>
+                    <p class="section-desc">Team leadership, project management, etc.</p>
+                    <div class="skillsEntries-management">
+                    </div>
+                    <button type="button" onclick="addSkillEntry('management')" class="add-more-btn">
+                        + Add Management Skill
+                    </button>
+                </div>
+
+                <div id="languages" class="skill-section">
+                    <h3>Languages</h3>
+                    <p class="section-desc">Programming and natural languages.</p>
+                    <div class="skillsEntries-languages">
+                    </div>
+                    <button type="button" onclick="addSkillEntry('languages')" class="add-more-btn">
+                        + Add Language
+                    </button>
+                </div>
+
+                <div id="tools" class="skill-section">
+                    <h3>Tools & Software</h3>
+                    <p class="section-desc">Software, platforms, and design tools.</p>
+                    <div class="skillsEntries-tools">
+                    </div>
+                    <button type="button" onclick="addSkillEntry('tools')" class="add-more-btn">
+                        + Add Tool
+                    </button>
+                </div>
+
+                <div id="other" class="skill-section">
+                    <h3>Other Skills</h3>
+                    <p class="section-desc">Any other relevant skills.</p>
+                    <div class="skillsEntries-other">
+                    </div>
+                    <button type="button" onclick="addSkillEntry('other')" class="add-more-btn">
+                        + Add Skill
+                    </button>
+                </div>
+
+                <form id="skillsForm" style="display: none;">
+                </form>
+
+                <div class="buttons">
+                    <button type="button" onclick="goBack()" class="back-btn">
+                        ← Back
+                    </button>
+
+                    <div class="right-buttons">
+                        <button type="button" onclick="previewSkills()" class="preview-btn">
+                            Preview
+                        </button>
+
+                        <button type="button" onclick="saveSkills()" class="save-btn">
+                            Save
+                        </button>
+
+                        <button type="button" onclick="nextPage()" class="next-btn">
+                            Next →
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="/auth/auth.js"></script>
+    <script src="/resume-create/skills/skills.js"></script>
+</body>
+
+</html>

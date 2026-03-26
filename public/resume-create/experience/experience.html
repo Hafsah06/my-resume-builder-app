@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience | Resume Builder</title>
+    <link rel="stylesheet" href="/resume-create/experience/experience.css">
+</head>
+
+<body>
+    <main class="page-wrapper">
+        <section class="experience-page">
+            <div class="page-header">
+                <div>
+                    <span class="page-badge">Resume Builder</span>
+                    <h1>Work Experience</h1>
+                    <p>
+                        Add your professional work experience. You can add multiple experience entries.
+                    </p>
+                </div>
+            </div>
+
+            <div class="form-card">
+                <div id="experienceEntries">
+                </div>
+
+                <button type="button" onclick="addExperienceEntry()" class="add-more-btn">
+                    + Add More Experience
+                </button>
+
+                <form id="experienceForm" style="display: none;">
+                </form>
+
+                <div class="buttons">
+                    <button type="button" onclick="goBack()" class="back-btn">
+                        ← Back
+                    </button>
+
+                    <div class="right-buttons">
+                        <button type="button" onclick="previewExperience()" class="preview-btn">
+                            Preview
+                        </button>
+
+                        <button type="button" onclick="saveExperience()" class="save-btn">
+                            Save
+                        </button>
+
+                        <button type="button" onclick="nextPage()" class="next-btn">
+                            Next →
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="/auth/auth.js"></script>
+    <script src="/resume-create/experience/experience.js"></script>
+</body>
+
+</html>
